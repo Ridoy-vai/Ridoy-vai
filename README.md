@@ -87,7 +87,7 @@ const ridoy = {
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ridoy-vai&show_icons=true&theme=react&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=c9d1d9" />
-<img height="165" src="https://streak-stats.demolab.com/?user=Ridoy-vai&theme=react&hide_border=true&background=0d1117&stroke=10b981&ring=10b981&fire=10b981&currStreakLabel=10b981" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Ridoy-vai&theme=react&hide_border=true&background=0d1117&stroke=10b981&ring=10b981&fire=10b981&currStreakLabel=10b981" />
 
 <br/>
 
@@ -97,7 +97,7 @@ const ridoy = {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ridoy-vai&theme=github-compact&hide_border=true&bg_color=0d1117&color=10b981&line=10b981&point=ffffff" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ridoy-vai&theme=react-dark&hide_border=true&bg_color=0d1117&color=10b981&line=10b981&point=ffffff" width="100%"/>
 
 </div>
 
@@ -117,21 +117,13 @@ Traveler / Agency / Admin roles with package management, dashboards, and role-ba
 Groq/Llama AI shopping assistant, Stripe checkout, admin/user dashboards, and a floating AI chat widget with persisted history.
 `Next.js` `Express` `MongoDB` `Groq AI` `Stripe`
 
-### 🔄 [SkillSwap](https://github.com/Ridoy-vai/SkillSwap) — Peer-to-Peer Skill Exchange Platform
-A platform where users trade skills and knowledge with each other instead of money — profile matching, request/exchange flow, and dashboards.
-`Next.js` `Express` `MongoDB` `Tailwind CSS`
-
-### ⚡ [BijliMart](https://github.com/Ridoy-vai/BijliMart) — Electronics E-Commerce
+### ⚡ BijliMart — Electronics E-Commerce
 Cross-page search, product seeding pipeline, and dynamic product management.
 `Next.js` `Express` `MongoDB`
 
-### 📚 [TutorBook](https://github.com/Ridoy-vai/TutorBook) — Tutor Booking Platform
+### 📚 TutorBook — Tutor Booking Platform
 Early full-stack project connecting students with tutors, built on core CRUD & auth patterns.
 `React` `Firebase` `Node.js`
-
-### 🧱 [Akij Seramix](https://github.com/Ridoy-vai/Akij-Seramix) — Tiles E-Commerce
-Product catalog and e-commerce flow for a tiles brand — one of my foundational full-stack builds.
-`React` `Node.js` `MongoDB`
 
 <div align="center">
 <sub>🔗 More projects on my <a href="https://github.com/Ridoy-vai?tab=repositories">GitHub Repositories</a></sub>
