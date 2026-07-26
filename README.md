@@ -9,10 +9,10 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Ridoy-vai&color=10b981&style=flat-square&label=Profile+Views" />
-<a href="https://linkedin.com/in/your-linkedin-handle">
+<a href="[https://linkedin.com/in/your-linkedin-handle](https://www.linkedin.com/in/md-shahriar-ridoy-vai/)">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:your-email@example.com">
+<a href="mailto:mdsahariyarridoy@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.fiverr.com/your-fiverr-handle">
@@ -27,8 +27,8 @@
 
 ```typescript
 const ridoy = {
-  role: "Full Stack Web Developer (Fresher)",
-  location: "Dhaka, Bangladesh",
+  role: "Full Stack Web Developer",
+  location: "Tarash, Sirajgang, Dhaka, Bangladesh",
   background: "Self-taught developer — Programming Hero web dev graduate",
   stack: ["Next.js (App Router)", "TypeScript", "Express.js", "MongoDB", "Tailwind CSS"],
   focus: "Building production-style full-stack apps with real auth, payments & dashboards",
