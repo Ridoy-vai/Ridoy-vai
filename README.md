@@ -117,13 +117,21 @@ Traveler / Agency / Admin roles with package management, dashboards, and role-ba
 Groq/Llama AI shopping assistant, Stripe checkout, admin/user dashboards, and a floating AI chat widget with persisted history.
 `Next.js` `Express` `MongoDB` `Groq AI` `Stripe`
 
-### ⚡ BijliMart — Electronics E-Commerce
+### 🔄 [SkillSwap](https://github.com/Ridoy-vai/SkillSwap) — Peer-to-Peer Skill Exchange Platform
+A platform where users trade skills and knowledge with each other instead of money — profile matching, request/exchange flow, and dashboards.
+`Next.js` `Express` `MongoDB` `Tailwind CSS`
+
+### ⚡ [BijliMart](https://github.com/Ridoy-vai/BijliMart) — Electronics E-Commerce
 Cross-page search, product seeding pipeline, and dynamic product management.
 `Next.js` `Express` `MongoDB`
 
-### 📚 TutorBook — Tutor Booking Platform
+### 📚 [TutorBook](https://github.com/Ridoy-vai/TutorBook) — Tutor Booking Platform
 Early full-stack project connecting students with tutors, built on core CRUD & auth patterns.
 `React` `Firebase` `Node.js`
+
+### 🧱 [Akij Seramix](https://github.com/Ridoy-vai/Akij-Seramix) — Tiles E-Commerce
+Product catalog and e-commerce flow for a tiles brand — one of my foundational full-stack builds.
+`React` `Node.js` `MongoDB`
 
 <div align="center">
 <sub>🔗 More projects on my <a href="https://github.com/Ridoy-vai?tab=repositories">GitHub Repositories</a></sub>
